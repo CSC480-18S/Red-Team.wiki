@@ -4,9 +4,13 @@ For some crazy reason, LibGDX doesn't work properly without a bit of tinkering, 
 
 # IntelliJ
 
+When you are going to open the project for the first time, import your project at the root, and then click `import from Gradle`.  Then tick the `auto import` box, and click finish.  Then proceed with the following steps.
+
 https://github.com/libgdx/libgdx/wiki/Gradle-and-Intellij-IDEA
 
 # Eclipse
+
+Gradle builds should automatically be imported, unless otherwise shown (I don't use Eclipse so I wouldn't know), and then follow the next steps.
 
 https://stackoverflow.com/questions/22822767/file-not-found-when-running-new-libgdx-project
 
