@@ -1,5 +1,7 @@
 If you try to run the project without following these steps, you will run into errors telling you that the project cannot find the assets in the assets folder, although it looks like everything is working fine.
 
+**The LibGDX project lives in the folder called _Server Frontend_**.  When importing click this folder, not the entire project with all of the sub-projects or it won't work.
+
 For some crazy reason, LibGDX doesn't work properly without a bit of tinkering, so here are the steps to get it working in each respective IDE:
 
 # IntelliJ
