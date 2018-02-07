@@ -12,13 +12,10 @@ https://github.com/libgdx/libgdx/wiki/Gradle-and-Intellij-IDEA
 
 # Eclipse
 
-Gradle builds should automatically be imported, unless otherwise shown (I don't use Eclipse so I wouldn't know), and then follow the next steps.
+Gradle builds should automatically be imported, unless otherwise shown (Unknown for Eclipse), and then follow the next steps.
 
 https://stackoverflow.com/questions/22822767/file-not-found-when-running-new-libgdx-project
 
 # Netbeans/Others
 
-While there are ways to properly get it done, Netbeans, and other IDEs don't have the same support as the above two IDEs.  I would recommend getting one of them, I use IntelliJ, but Eclipse is just as good.
-
-Thanks,
-- Landon
+While there are ways to properly get it done, Netbeans, and other IDEs don't have the same support as the above two IDEs.  We would recommend getting one of them.
