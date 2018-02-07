@@ -5,7 +5,7 @@
     * [Tech Stack](https://github.com/CSC480-18S/Red-Team/wiki/Tech-Stack)
 * Meetings
     * Entire Team (TBA)
-        * [1/30/18](https://github.com/CSC480-18S/Red-Team/wiki/1_30_18)
+        * [1/30/18](https://github.com/CSC480-18S/Red-Team/wiki/Team-1_30_18)
     * Engine (TBA)
     * GUI (TBA)
     * Database (TBA)
