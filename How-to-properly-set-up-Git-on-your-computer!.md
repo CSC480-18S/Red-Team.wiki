@@ -88,4 +88,4 @@ Since some of you may not be super comfortable using just the terminal for Git o
 
 Hope this helped! Any questions, feel free to ask me!
 
-_[Landon Patmore](github.com/landonp1203)_
+_[Landon Patmore](https://www.github.com/landonp1203)_
