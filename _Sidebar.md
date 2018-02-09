@@ -9,4 +9,5 @@
     * Engine
         * [2/7/18](https://github.com/CSC480-18S/Red-Team/wiki/Engine-2_7_18)
     * GUI (TBA)
-    * Database (TBA)
+    * Database
+        * [2/7/18](https://github.com/CSC480-18S/Red-Team/wiki/DB-2_7_18)
