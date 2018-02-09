@@ -1,9 +1,5 @@
 Type: Daily Scrum
 
-Time: 5:30pm
-
-Place: Shinneman 442
-
 ***
 Have Done:
 * Broke up all of the major aspects of the game into major sections
