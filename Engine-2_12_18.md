@@ -5,9 +5,9 @@ Type: Daily Scrum
 * Created a spreadsheet breaking up the API into user, stats, and game
 * Have begun to fill in each of the sheet components with api functions
 * Assigned team members to specific components
-* breakdown:
- * Engine Backend: Cesar, Gage (Landon floater)
- * Engine Frontend: James, Chris, Me (Landon floater)
+* breakdown: 
+   * Engine Backend: Cesar, Gage (Landon floater) 
+   * Engine Frontend: James, Chris, Me (Landon floater)
 
 ### Currently:
 * (3/2)Building API endpoints
