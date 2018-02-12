@@ -1,13 +1,13 @@
 Type: Daily Scrum
 
 ***
-Have Done:
+**Have Done:**
 * Broke up all of the major aspects of the game into major sections
 * Assigned teams to the corresponding sections
 * Finalize technology decisions for each section
 * Created a visual representation for how each section will interact in the larger application
 
-Section & Tech:
+**Section & Tech:**
 
 | **Component**              | **Stack**        |
 |----------------------------|------------------|
@@ -18,12 +18,12 @@ Section & Tech:
 | Server Frontend            | LibGDX           |
 | Server Statistics Frontend | Java             |
 
-Current:
+**Current:**
 * **(2/7 to 2/8)** Divide up team members and assign to major sections
 
-Next:
+**Next:**
 * **(2/12)** Discuss and lay out API endpoints
 * **(2/12)** Discuss underlying logic implementations
 
-Roadblocks:
+**Roadblocks:**
 * We are currently on track with our goals for Friday and Monday
