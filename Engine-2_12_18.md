@@ -1,4 +1,5 @@
-Red Engine Daily Scrum(2/12):
+Type: Daily Scrum
+***
 
 ### Have Done:
 * Created a spreadsheet breaking up the API into user, stats, and game
