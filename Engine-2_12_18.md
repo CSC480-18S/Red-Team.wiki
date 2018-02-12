@@ -6,8 +6,8 @@ Type: Daily Scrum
 * Have begun to fill in each of the sheet components with api functions
 * Assigned team members to specific components
 * breakdown:
-**Engine Backend: Cesar, Gage (Landon floater)
-**Engine Frontend: James, Chris, Me (Landon floater)
+* * Engine Backend: Cesar, Gage (Landon floater)
+* * Engine Frontend: James, Chris, Me (Landon floater)
 
 ### Currently:
 * (3/2)Building API endpoints
