@@ -1,6 +1,6 @@
 Red Engine Daily Scrum(2/14):
 
-###Have Done:
+### Have Done:
 * Created the Api endpoints for
    * GET:
    /addUserPage
@@ -13,12 +13,12 @@ Red Engine Daily Scrum(2/14):
 * To demo progress we added HTML Pages addUser and allUsers
  
 
-###Currently:
+### Currently:
 * (3/2)Building API endpoints
 * (2/16)Discuss underlying logic implementations 
 
-###Next:
+### Next:
 * (2/16)Begin to implement the underlying logic
 
-###RoadBlocks:
+### RoadBlocks:
 * none currently
