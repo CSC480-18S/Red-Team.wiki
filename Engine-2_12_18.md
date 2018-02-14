@@ -14,7 +14,7 @@ Type: Daily Scrum
 * (2/16)Discuss underlying logic implementations 
 
 ### Next:
-* (2/6)Begin to implement the underlying logic
+* (2/16)Begin to implement the underlying logic
 
 ### RoadBlocks:
 * Coming up with a sufficient number of stats for the game
