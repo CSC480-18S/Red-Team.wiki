@@ -1,4 +1,5 @@
-Red Engine Daily Scrum(2/14):
+Type: Daily Scrum
+***
 
 ### Have Done:
 * Created the Api endpoints for
