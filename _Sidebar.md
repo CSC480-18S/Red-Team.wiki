@@ -12,7 +12,6 @@
         * [2/12/18](https://github.com/CSC480-18S/Red-Team/wiki/Engine-2_12_18)
         * [2/14/18](https://github.com/CSC480-18S/Red-Team/wiki/Engine-2_14_18)
         * [2/19/18](https://github.com/CSC480-18S/Red-Team/wiki/Engine-2_19_18)
-
     * GUI
         * [2/7/18](https://github.com/CSC480-18S/Red-Team/wiki/GUI-2_7_18)
         * [2/9/18](https://github.com/CSC480-18S/Red-Team/wiki/GUI-2_9_18)
