@@ -20,3 +20,9 @@
         * [2/14/18](https://github.com/CSC480-18S/Red-Team/wiki/GUI-2_14_18)
     * Database
         * [2/7/18](https://github.com/CSC480-18S/Red-Team/wiki/DB-2_7_18)
+
+
+Daily Scrums
+* [Red Database](https://docs.google.com/document/d/e/2PACX-1vTmUOXaH1w-Le9xtnzAcZT25FMTvOKjrFJBLaNbRuU_mkauU38j9G9ijZ4YbIYArDM7czsCb5clV_T4/pub)
+* [Red Engine](https://docs.google.com/document/d/e/2PACX-1vTUxdf02orEalt9S0FOqMVpTevk0kSLO8QLpayXawiTl9DWJPR3G0IS0cQmko_Jr7IJ8hDbNZw9kF02/pub)
+* [Red GUI](https://docs.google.com/document/d/e/2PACX-1vSE3em0o2FSsCVpEeoKu4DJB2W6wagYD4XMdbKwdf9ZthyRAZRCCHPy1Ox9bFBSj4skLNu3kqiqmsFe/pub)
