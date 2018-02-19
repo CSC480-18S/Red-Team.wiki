@@ -11,10 +11,11 @@ Red Engine Daily Scrum(2/19):
 ### Currently:
 * (3/2)Building API endpoints
 * (2/23)Discuss underlying logic implementations 
+* (2/16)Begin to implement the underlying logic
+
 
 ### Next:
-- Api endpoints need to be tied with the database
-- (2/16)Begin to implement the underlying logic
+* Api endpoints need to be tied with the database
 
 ### RoadBlocks:
 * Still a fair amount of Logic to talk about and we are going to need to extend A3.1 another week
