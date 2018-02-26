@@ -17,4 +17,5 @@ Red Engine Daily Scrum(2/26):
 ### Next:
 * Api endpoints need to be tied with the database
 
-### RoadBlocks:
+### Roadblocks:
+None.
