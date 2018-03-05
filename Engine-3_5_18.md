@@ -14,7 +14,8 @@ Red Engine Daily Scrum(3/5):
 
 
 ### Next:
-* (3/9)Discuss AI implementation 
+* (3/5)Discuss AI implementation 
+* (3/12) Implement AI
 
 
 ### RoadBlocks:
