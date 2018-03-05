@@ -1,4 +1,4 @@
-Red Engine Daily Scrum(2/28):
+Type: Daily Scrum
 ***
 
 ### Have Done:
