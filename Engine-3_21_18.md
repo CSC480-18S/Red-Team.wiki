@@ -2,7 +2,7 @@ Type: Daily Scrum
 ***
 
 ### Have Done:
-* initial AI connection to engine backend
+* Initial AI connection to engine backend
 
 ### Currently:
 * (3/21)Building out socket integration
