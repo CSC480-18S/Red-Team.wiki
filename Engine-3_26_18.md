@@ -19,5 +19,5 @@ Type: Daily Scrum
 ### RoadBlocks:
 * Extend AI Optimization to the end of the week
 * Extend Integrations to the end of the week as they are intertwined
-	 *Server Frontend
-	 *Socket.IO
+    *Server Frontend
+    *Socket.IO
