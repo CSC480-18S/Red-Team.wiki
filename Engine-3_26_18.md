@@ -16,8 +16,8 @@ Type: Daily Scrum
 ### Next:
 * (4/4) Feature Freeze Finalization
 
-### RoadBlocks:
+### Roadblocks:
 * Extend AI Optimization to the end of the week
 * Extend Integrations to the end of the week as they are intertwined
-  *Server Frontend
-  *Socket.IO
+ *Server Frontend
+ *Socket.IO
