@@ -5,6 +5,7 @@ Type: Daily Scrum
 * Created a Log in page
 * Created a Stats page and initial API connections
 * Created end game screen pop-up information
+* Now have Mac address scrapping
 
 
 ### Currently:
