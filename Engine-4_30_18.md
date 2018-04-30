@@ -21,7 +21,7 @@ Type: Daily Scrum
    * [314](https://github.com/CSC480-18S/Red-Team/issues/314)
    * [318](https://github.com/CSC480-18S/Red-Team/issues/318)
    * [326](https://github.com/CSC480-18S/Red-Team/issues/326)
-   *[330](https://github.com/CSC480-18S/Red-Team/issues/330)
+   * [330](https://github.com/CSC480-18S/Red-Team/issues/330)
 
 ### Currently:
 * (5/2)Correct any issues found
