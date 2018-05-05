@@ -5,7 +5,7 @@ Type: Daily Scrum
 * fixed issues:
    * diconnect on error change
    * fixed AI bug, made interface changes
-   *
+   
 
 ### Currently:
 * (5/2)Correct any issues found
